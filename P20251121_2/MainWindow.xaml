@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:P20251121_2"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="MainWindow" Height="450" Width="300">
     <Grid>
         <DockPanel>
             <Menu DockPanel.Dock="Top">
@@ -17,6 +17,8 @@
                 </MenuItem>
             </Menu>
         </DockPanel>
-        <TextBox x:Name="textbox" TextWrapping="Wrap" Text="TextBox" Width="500"/>
+
+        <TextBox x:Name="textbox" TextWrapping="Wrap" Text="Név:" Width="200" Height="100" Margin="0 0 0 200" />
+        <TextBox x:Name="textbox2" TextWrapping="Wrap" Text="Életkor:" Width="200" Height="100" Margin="0 200 0 0"/>
     </Grid>
 </Window>
